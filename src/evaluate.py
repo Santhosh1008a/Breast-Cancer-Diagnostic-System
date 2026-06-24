@@ -80,6 +80,10 @@ def evaluate_and_select_best_model(trained_models, X_test, y_test):
         plt.xlabel('Predicted')
         plt.ylabel('Actual')
         plt.savefig(f'outputs/confusion_matrix_{name.replace(" ", "_").lower()}.png', bbox_inches='tight')
+
+        # Keep a general one for the best model or latest one as 'confusion_matrix.png'
+        if name == best_model_name or best_model_name is None:
+            plt.savefig('outputs/confusion_matrix.png', bbox_inches='tight')
         plt.close()
 
     # Finish ROC curve plot
@@ -90,7 +94,7 @@ def evaluate_and_select_best_model(trained_models, X_test, y_test):
     plt.ylabel('True Positive Rate')
     plt.title('Receiver Operating Characteristic (ROC) Curves')
     plt.legend(loc="lower right")
-    plt.savefig('outputs/roc_curves.png', bbox_inches='tight')
+    plt.savefig('outputs/roc_curve.png', bbox_inches='tight')
     plt.close()
 
     # Print results summary

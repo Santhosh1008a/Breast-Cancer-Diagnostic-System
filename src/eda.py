@@ -34,7 +34,7 @@ def perform_eda():
     for p in ax.patches:
         ax.annotate(f'{p.get_height()}', (p.get_x() + p.get_width() / 2., p.get_height()),
                     ha='center', va='center', xytext=(0, 5), textcoords='offset points')
-    plt.savefig('outputs/target_distribution.png', bbox_inches='tight')
+    plt.savefig('outputs/class_distribution.png', bbox_inches='tight')
     plt.close()
 
     # 2. Correlation heatmap
@@ -87,7 +87,7 @@ def perform_eda():
 
     pairplot = sns.pairplot(df[pairplot_cols], hue='target', palette='viridis', corner=True)
     pairplot.fig.suptitle('Pairplot of Top 5 Important Features', y=1.02)
-    pairplot.savefig('outputs/important_features_pairplot.png', bbox_inches='tight')
+    pairplot.savefig('outputs/pairplot.png', bbox_inches='tight')
     plt.close()
 
     print("EDA completed. Visualizations saved to outputs/ directory.")

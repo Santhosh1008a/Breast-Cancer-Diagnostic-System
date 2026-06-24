@@ -36,12 +36,6 @@ env.bak/
 venv.bak/
 
 # Project specific
-models/*.joblib
-!models/.gitkeep
-outputs/*.png
-outputs/*.csv
-!outputs/.gitkeep
+# We want models, outputs, and screenshots to be tracked for CodTech submission
 dataset/*.csv
 !dataset/.gitkeep
-screenshots/*.png
-!screenshots/.gitkeep

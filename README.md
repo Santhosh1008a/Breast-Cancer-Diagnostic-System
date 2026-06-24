@@ -16,6 +16,26 @@ The scope of this project includes:
 * **Full Name:** Santhosh Kumar.S
 * **No. of Weeks:** 6 Weeks
 
+## Screenshots & Outputs
+
+### Terminal Execution
+![Terminal Execution](screenshots/terminal_execution.png)
+
+### Prediction Output
+![Prediction Output](screenshots/prediction_output.png)
+
+### Model Comparison
+![Model Comparison](screenshots/model_comparison.png)
+
+### ROC Curve
+![ROC Curve](screenshots/roc_curve.png)
+
+### Confusion Matrix
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
+### Feature Importance
+![Feature Importance](screenshots/feature_importance.png)
+
 ## Folder Structure
 ```text
 Breast-Cancer-Diagnostic-System/

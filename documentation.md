@@ -18,6 +18,9 @@ EDA is performed to understand the distribution and relationships of features. K
 - Correlation heatmap of features
 - Feature distributions for mean radius, mean texture, mean perimeter, and mean area
 - Feature importance is calculated using a preliminary Random Forest model to determine the Top 5 most important features.
+
+  ![Feature Importance](screenshots/feature_importance.png)
+
 - A pairplot is generated based on the top 5 important features to observe multidimensional relationships.
 
 ### 3.2 Data Preprocessing
@@ -39,6 +42,15 @@ Models are evaluated on the test set using standard classification metrics:
 - Recall
 - F1-Score
 - ROC-AUC Score
+
+**Model Comparison:**
+![Model Comparison](screenshots/model_comparison.png)
+
+**Confusion Matrix (Best Model):**
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
+**ROC Curve:**
+![ROC Curve](screenshots/roc_curve.png)
 
 **Selection Criteria:**
 In the context of medical diagnosis, False Negatives (predicting benign when it's malignant) are highly detrimental. Therefore, **F1-Score** is used as the primary selection metric. If F1-Scores are similar, **Recall** is used as the tie-breaker to ensure the chosen model minimizes false negatives. The selected model is saved using `joblib`.
