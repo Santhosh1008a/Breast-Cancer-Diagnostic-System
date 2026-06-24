@@ -1,5 +1,7 @@
 # Breast Cancer Diagnostic System
-
+**Intern ID:** CTTS057   
+**No. of Weeks:** 6 Weeks  
+**Project Name:** Breast Cancer Diagnostic System
 ## Project Overview
 This project is an end-to-end Machine Learning pipeline designed to classify breast cancer tumors as either **Benign** or **Malignant** using the Breast Cancer Wisconsin dataset. It encompasses exploratory data analysis, data preprocessing, model training, evaluation, and prediction.
 
@@ -11,10 +13,6 @@ The scope of this project includes:
 - **Model Evaluation:** Comparing models based on metrics such as Accuracy, Precision, Recall, F1-Score, and ROC-AUC. Selecting the best model with an emphasis on F1-Score and Recall (to minimize false negatives in a medical context).
 - **Prediction:** A script to predict the tumor class for new patient data.
 
-## Intern Information
-* **Intern ID:** CTTS057
-* **Full Name:** Santhosh Kumar.S
-* **No. of Weeks:** 6 Weeks
 
 ## Screenshots & Outputs
 
